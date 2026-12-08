@@ -1,0 +1,33 @@
+{
+  "id": "chatcmpl-7f0f76fb-c9b4-4ba5-b42a-e29dfbcd1aa2",
+  "object": "chat.completion",
+  "created": 1795532471,
+  "model": "qwen/qwen3.8-27b",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Para calcular el área de un círculo, utilizamos la fórmula:\n\n\\[\nA = \\pi r^2\n\\]\n\nDónde:\n- \\( A \\) es el área,\n- \\( \\pi \\) es aproximadamente \\( 3.1416 \\),\n- \\( r \\) es el radio (en este caso, 5 cm).\n\n**Cálculo:**\n\n\\[\nA = \\pi \\times (5)^2 = \\pi \\times 25 \\approx 3.1416 \\times 25 = 78.54\n\\]\n\n**Respuesta final:**\n\n\\[\n\\boxed{78.54\\ \\text{cm}^2}\n\\]"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "queue_time": 0.093306084,
+    "prompt_tokens": 51,
+    "prompt_time": 0.003651352,
+    "completion_tokens": 159,
+    "completion_time": 0.328422076,
+    "total_tokens": 210,
+    "total_time": 0.332073428
+  },
+  "usage_breakdown": null,
+  "system_fingerprint": "fp_c14f15bfae",
+  "x_groq": {
+    "id": "req_01m8716f6wemhshj0mvybw6st3",
+    "seed": 51207946
+  },
+  "service_tier": "on_demand"
+}

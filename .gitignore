@@ -1,0 +1,30 @@
+# Gradle caches and build outputs
+.gradle/
+**/.gradle/
+**/build/
+
+# Node.js and frontend build outputs
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Downloaded embedding model files
+02.embeddings/modelos/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.iml
+out/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+*.swp
