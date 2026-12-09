@@ -12,6 +12,7 @@ public class ChatModelMain {
 
     final static String BASEURL= "https://api.groq.com/openai/v1";
 
+    //API KEY PRUEBA, TEMPORAL, NO VALIDA ACTUALMENTE
     final static String KEY = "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";
 
     final static String MODEL = "qwen/qwen3.8-27b";
